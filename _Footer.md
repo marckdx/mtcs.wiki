@@ -1,0 +1,1 @@
+Todos os direitos reservados Marco Aurélio Lima e Renan Sanchez
