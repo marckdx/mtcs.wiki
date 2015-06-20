@@ -4,11 +4,11 @@
 O MTCS é um sistema de avaliação de desempenho de classificadores desenvolvido na plataforma Java para cumprir as exigências da disciplina de Inteligência Artificial, ministrada pelo professor Mestre Leonardo Villani na Faculdade de Tecnologia de Praia Grande.
 
 Algorítmos suportados:
-*J48 : Árvore de Decisão (Versão R) - dados nominais
-*KNN : k-Vizinhos mais próximos - dados contínuos
-*IB1 : Vizinho mais próximo - dados contínuos
-*ID3 : Árvore de Decisão (Versão Tradicional) - dados nominais
-*NaiveBayes : NaiveBayes - dados nominais
+* J48 : Árvore de Decisão (Versão R) - dados nominais
+* KNN : k-Vizinhos mais próximos - dados contínuos
+* IB1 : Vizinho mais próximo - dados contínuos
+* ID3 : Árvore de Decisão (Versão Tradicional) - dados nominais
+* NaiveBayes : NaiveBayes - dados nominais
 
 ### Como classificar?
 
