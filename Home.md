@@ -4,12 +4,12 @@
 ### Como classificar?
 
 <ol>
-   <li>Execute o sistema<li>
-   <li>Vá em "<i>Selecionar Base</i>"<li>
-   <li>Busque um arquivo <i>.arff</i><li>
-   <li>Vá em "<i>Configurações > Plano de testes</i>"<li>
-   <li>Selecione os testes que deseja efetuar<li>
-   <li>Clique em "<i>Executar</i>"<li>
+   <li>Execute o sistema</li>
+   <li>Vá em "<i>Selecionar Base</i>"</li>
+   <li>Busque um arquivo <i>.arff</i></li>
+   <li>Vá em "<i>Configurações > Plano de testes</i>"</li>
+   <li>Selecione os testes que deseja efetuar</li>
+   <li>Clique em "<i>Executar</i>"</li>
 </ol>
 
 
