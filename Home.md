@@ -22,5 +22,5 @@ Algorítmos suportados:
 </ol>
 
 
-### Ocorreu um erro, onde retortá-lo?
+### Ocorreu um erro, para quem reportá-lo?
 Basta enviar um e-mail para mtcs@megari.com.br
