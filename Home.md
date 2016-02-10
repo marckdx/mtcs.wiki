@@ -23,4 +23,4 @@ Algorítmos suportados:
 
 
 ### Ocorreu um erro, para quem reportá-lo?
-Basta enviar um e-mail para mtcs@megari.com.br
+Basta enviar um e-mail para contato@megari.com.br ou marckdx@outlook.com
